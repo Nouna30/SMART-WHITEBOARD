@@ -1,0 +1,11 @@
+{
+    "camera_index": 0,
+    "canvas_width": 1285,
+    "canvas_height": 720,
+    "camera_width": 1267,
+    "camera_height": 720,
+    "calibration_file": "calibration_data.json",
+    "window_name": "Whiteboard Camera Calibration",
+    "remote_next_code": 34,
+    "remote_previous_code": 33
+}
